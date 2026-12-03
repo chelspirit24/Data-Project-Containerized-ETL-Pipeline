@@ -110,29 +110,6 @@ Example shootout row:
 1999-07-10,United States,China,0,0,FIFA World Cup,Pasadena,United States,False,True,5,4,United States
 ```
 
-## Repository Structure
-
-```text
-.
-├── Dockerfile                  # Container definition (Python 3.13-slim + dependencies + ETL & tests)
-├── .dockerignore               # Excludes local venv, caches, notebooks, and generated outputs from builds
-├── .gitignore                  # Excludes local venv, caches, .env, and generated output/ from Git
-├── .env.example                # Example environment variables (OUTPUT_DIR and optional MongoDB Atlas config)
-├── LICENSE                     # MIT License
-├── requirements.txt            # Python dependencies (pandas, numpy, pytest, pymongo[srv])
-├── etl.py                      # Extract, transform, CSV load, and optional MongoDB Atlas load
-├── tests/
-│   └── test_etl.py             # Automated pytest suite (5 test cases)
-├── results.csv                 # Input: women's international match results
-├── shootouts.csv               # Input: FIFA Women's World Cup penalty shootouts
-├── expected_output/
-│   └── womens_world_cup.csv    # Expected transformed output for verification
-├── assets/
-│   └── architecture.png        # Pipeline architecture diagram
-├── extra_credit/               # Cloud execution & MongoDB output verification screenshots
-└── README.md                   # Pipeline documentation
-```
-
 ## Tools & License
 
 - **Stack:** Python 3.13, [pandas](https://pandas.pydata.org/), [NumPy](https://numpy.org/), [PyMongo](https://pymongo.readthedocs.io/), [pytest](https://docs.pytest.org/), and [Docker](https://www.docker.com/).
