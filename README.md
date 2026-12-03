@@ -17,7 +17,7 @@ A containerized Python ETL pipeline that filters international women's football 
 ## Data Sources
 
 - **International match results (`results.csv`):** *Women's International Football Results* dataset (Mart Jürisoo, Kaggle / GitHub: <https://github.com/martj42/womens-international-results>).
-- **FIFA Women's World Cup penalty shootouts (`shootouts.csv`):** Extracted from Wikipedia, [*List of FIFA Women's World Cup penalty shoot-outs*](https://en.wikipedia.org/wiki/List_of_FIFA_Women%27s_World_Cup_penalty_shoot-outs) (CC BY-SA 4.0).
+- **FIFA Women's World Cup penalty shootouts:** Extracted from Wikipedia, [*List of FIFA Women's World Cup penalty shoot-outs*](https://en.wikipedia.org/wiki/List_of_FIFA_Women%27s_World_Cup_penalty_shoot-outs) (CC BY-SA 4.0), converted into (`shootouts.csv`)
 
 ## Architecture
 
