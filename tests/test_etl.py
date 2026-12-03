@@ -3,7 +3,7 @@ import pytest
 
 from etl import extract, load, run_pipeline, transform
 
-# 1. Extraction: A known input produces the expected records and fields.
+# Extract 
 def test_extraction_returns_expected_records_and_fields(tmp_path):
     results_csv = tmp_path / "results.csv"
     shootouts_csv = tmp_path / "shootouts.csv"
@@ -39,7 +39,7 @@ def test_extraction_returns_expected_records_and_fields(tmp_path):
     assert shootouts.loc[0, "winner_penalties"] == 5
 
 
-# 2. Transformation: Chosen transformations produce specific, correct values.
+# Transform
 def test_transformation_filters_world_cup_and_computes_winners():
     sample_results = pd.DataFrame([
         {
@@ -90,7 +90,7 @@ def test_transformation_filters_world_cup_and_computes_winners():
     assert pd.isna(out.loc[1, "away_penalties"])
 
 
-# 3. Invalid or missing data: Missing/invalid rows are dropped; missing columns raise ValueError.
+# Invalid or missing data: Missing/invalid rows are dropped; missing columns raise ValueError.
 def test_invalid_or_missing_data_is_rejected_or_raises_error():
     dirty_results = pd.DataFrame([
         # Valid row
@@ -133,7 +133,7 @@ def test_invalid_or_missing_data_is_rejected_or_raises_error():
         transform(bad_schema, empty_shootouts)
 
 
-# 4. Loading: The saved CSV contains the expected fields and values.
+# Load
 def test_loading_writes_expected_csv_fields_and_values(tmp_path):
     transformed = pd.DataFrame([
         {
@@ -166,7 +166,7 @@ def test_loading_writes_expected_csv_fields_and_values(tmp_path):
     assert saved.loc[1, "away_penalties"] == 4
 
 
-# 5. Complete pipeline: Extraction through loading on a fixed sample produces expected output.
+# Extraction through loading on a fixed sample produces expected output.
 def test_complete_pipeline_produces_expected_final_output(tmp_path):
     results_csv = tmp_path / "results.csv"
     shootouts_csv = tmp_path / "shootouts.csv"

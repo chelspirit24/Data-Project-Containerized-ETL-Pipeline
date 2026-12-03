@@ -14,3 +14,5 @@ output/
 # OS / editor clutter
 .DS_Store
 .ipynb_checkpoints/
+
+.env

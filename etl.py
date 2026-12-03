@@ -108,21 +108,62 @@ def load(world_cup: pd.DataFrame, output_dir: Path) -> Path:
     return output_path
 
 
-def run_pipeline(
-    results_path="results.csv",
-    shootouts_path="shootouts.csv",
-    output_dir=None,
-) -> Path:
+# Loading to MongoDB
+from pymongo import MongoClient
+
+
+def to_mongo_records(world_cup: pd.DataFrame) -> list[dict]:
+    """Convert DataFrame rows to MongoDB-safe Python dicts (pd.NA -> None)."""
+    df = world_cup.copy()
+    df["date"] = pd.to_datetime(df["date"]).dt.strftime("%Y-%m-%d")
+
+    records = []
+    for row in df.to_dict(orient="records"):
+        cleaned = {
+            k: (None if pd.isna(v) else (v.item() if hasattr(v, "item") else v))
+            for k, v in row.items()
+        }
+        records.append(cleaned)
+    return records
+
+
+def load_to_mongodb(world_cup: pd.DataFrame) -> int:
+    """Load transformed matches into MongoDB Atlas when MONGODB_ATLAS_URL is set."""
+    url = os.environ.get("MONGODB_ATLAS_URL")
+    if not url:
+        return 0  
+
+    db_name = os.environ.get("MONGODB_DB", "womens_world_cup")
+    col_name = os.environ.get("MONGODB_COLLECTION", "matches")
+
+    client = MongoClient(
+        url,
+        username=os.environ.get("MONGODB_ATLAS_USER"),
+        password=os.environ.get("MONGODB_ATLAS_PWD"),
+        serverSelectionTimeoutMS=10000,
+    )
+    try:
+        collection = client[db_name][col_name]
+        records = to_mongo_records(world_cup)
+        collection.delete_many({})          
+        if records:
+            collection.insert_many(records)
+        print(f"Loaded {len(records)} documents into {db_name}.{col_name}")
+        return len(records)
+    finally:
+        client.close()
+
+def run_pipeline(results_path="results.csv", shootouts_path="shootouts.csv", output_dir=None) -> Path:
     if output_dir is None:
         output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     results, shootouts = extract(results_path, shootouts_path)
     world_cup = transform(results, shootouts)
-    return load(world_cup, output_dir)
-
+    output_path = load(world_cup, output_dir)
+    load_to_mongodb(world_cup)
+    return output_path
 
 def main():
     run_pipeline()
-
 
 if __name__ == "__main__":
     main()
