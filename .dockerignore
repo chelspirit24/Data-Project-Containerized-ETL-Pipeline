@@ -1,0 +1,6 @@
+womensfootball.venv/
+output/
+.git/
+*.ipynb
+womens_world_cup.csv
+__pycache__/

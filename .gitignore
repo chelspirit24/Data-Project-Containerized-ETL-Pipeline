@@ -1,0 +1,16 @@
+# Virtual environments
+womensfootball.venv/
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated pipeline output (created at runtime via Docker volume mount)
+output/
+
+# OS / editor clutter
+.DS_Store
+.ipynb_checkpoints/
