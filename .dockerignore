@@ -1,5 +1,6 @@
 womensfootball.venv/
 output/
+expected_output/
 .git/
 *.ipynb
 womens_world_cup.csv

@@ -18,19 +18,24 @@ A containerized Python ETL pipeline that filters international women's football 
 ├── Dockerfile           # Container definition (Python 3.13-slim + dependencies + ETL & tests)
 ├── .dockerignore        # Excludes local venv, caches, notebooks, and generated outputs from builds
 ├── .gitignore           # Excludes local venv, caches, and generated output/ from Git
+├── .env.example         # Example environment variable configuration (OUTPUT_DIR)
+├── LICENSE              # MIT License
 ├── requirements.txt     # Python dependencies (pandas, numpy, pytest)
 ├── etl.py               # Extract, transform, and load pipeline
 ├── tests/
 │   └── test_etl.py      # Automated pytest suite (5 required test cases)
 ├── results.csv          # Sample input: women's international match results
 ├── shootouts.csv        # Sample input: FIFA Women's World Cup penalty shootouts
+├── expected_output/
+│   └── womens_world_cup.csv  # Expected transformed output for verification
 └── README.md            # Build, run, test, and output documentation
 ```
 
-## Prerequisites
+## Prerequisites & Configuration
 
 - **Docker** (Docker Desktop or Rancher Desktop with `dockerd (moby)`).
-- No Python installation or application dependencies are required on the host machine.
+- No Python installation, API keys, or secrets are required on the host machine.
+- **Environment variables (optional):** See `.env.example`. `etl.py` reads `OUTPUT_DIR` (defaults to `/output` inside the container). To override it at run time, pass `-e OUTPUT_DIR=/custom/path` or `--env-file .env` to `docker run`.
 
 ## Build the Image
 
@@ -75,6 +80,7 @@ Because `-v "$PWD/output":/output` mounts the host's `output/` folder into the c
 
 - **Container path:** `/output/womens_world_cup.csv`
 - **Host path:** `./output/womens_world_cup.csv`
+- **Expected output reference:** [`expected_output/womens_world_cup.csv`](expected_output/womens_world_cup.csv)
 - **Shape:** `348 rows × 13 columns` (`349` lines including the header), including `11` matches decided by penalty shootouts.
 
 ### Columns
@@ -97,3 +103,10 @@ Example row decided by a penalty shootout:
 ```csv
 1999-07-10,United States,China,0,0,FIFA World Cup,Pasadena,United States,False,True,5,4,United States
 ```
+
+## Data Sources & Credits
+
+- **International match results (`results.csv`):** *Women's International Football Results* dataset (Mart Jürisoo, Kaggle / GitHub: <https://github.com/martj42/womens-international-results>).
+- **FIFA Women's World Cup penalty shootouts (`shootouts.csv`):** Extracted from Wikipedia, [*List of FIFA Women's World Cup penalty shoot-outs*](https://en.wikipedia.org/wiki/List_of_FIFA_Women%27s_World_Cup_penalty_shoot-outs) (CC BY-SA 4.0).
+- **Code & Tools:** Built with Python 3.13, [pandas](https://pandas.pydata.org/), [NumPy](https://numpy.org/), [pytest](https://docs.pytest.org/), and [Docker](https://www.docker.com/).
+- **License:** Released under the [MIT License](LICENSE).

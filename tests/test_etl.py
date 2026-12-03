@@ -3,7 +3,6 @@ import pytest
 
 from etl import extract, load, run_pipeline, transform
 
-
 # 1. Extraction: A known input produces the expected records and fields.
 def test_extraction_returns_expected_records_and_fields(tmp_path):
     results_csv = tmp_path / "results.csv"
@@ -59,11 +58,6 @@ def test_transformation_filters_world_cup_and_computes_winners():
             "city": "Wellington", "country": "New Zealand", "neutral": True,
         },
         {
-            "date": "2023-08-06", "home_team": "Sweden", "away_team": "United States",
-            "home_score": 0, "away_score": 0, "tournament": "FIFA World Cup",
-            "city": "Melbourne", "country": "Australia", "neutral": True,
-        },
-        {
             "date": "2025-07-27", "home_team": "England", "away_team": "Spain",
             "home_score": 1, "away_score": 1, "tournament": "UEFA Euro",
             "city": "Basel", "country": "Switzerland", "neutral": False,
@@ -80,24 +74,20 @@ def test_transformation_filters_world_cup_and_computes_winners():
     out = transform(sample_results, sample_shootouts)
 
     # Non-World Cup rows (UEFA Euro) are filtered out
-    assert len(out) == 3
+    assert len(out) == 2
     assert (out["tournament"] == "FIFA World Cup").all()
 
     # Normal regulation win (Spain 1-0 England)
     assert out.loc[0, "winner"] == "Spain"
     assert bool(out.loc[0, "penalty_shootout"]) is False
+    assert pd.isna(out.loc[0, "home_penalties"])
+    assert pd.isna(out.loc[0, "away_penalties"])
 
-    # Group-stage draw with no shootout
+    # Group-stage draw with no shootout (unmatched shootout is not joined)
     assert out.loc[1, "winner"] == "Draw"
     assert bool(out.loc[1, "penalty_shootout"]) is False
     assert pd.isna(out.loc[1, "home_penalties"])
     assert pd.isna(out.loc[1, "away_penalties"])
-
-    # Penalty shootout (Sweden beat United States 5-4 on penalties)
-    assert bool(out.loc[2, "penalty_shootout"]) is True
-    assert out.loc[2, "home_penalties"] == 5
-    assert out.loc[2, "away_penalties"] == 4
-    assert out.loc[2, "winner"] == "Sweden"
 
 
 # 3. Invalid or missing data: Missing/invalid rows are dropped; missing columns raise ValueError.

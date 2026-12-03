@@ -1,0 +1,349 @@
+date,home_team,away_team,home_score,away_score,tournament,city,country,neutral,penalty_shootout,home_penalties,away_penalties,winner
+1991-11-16,China,Norway,4,0,FIFA World Cup,Guangzhou,China,False,False,,,China
+1991-11-17,Denmark,New Zealand,3,0,FIFA World Cup,Guangzhou,China,True,False,,,Denmark
+1991-11-17,Japan,Brazil,0,1,FIFA World Cup,Foshan,China,True,False,,,Brazil
+1991-11-17,Sweden,United States,2,3,FIFA World Cup,Guangzhou,China,True,False,,,United States
+1991-11-17,Germany,Nigeria,4,0,FIFA World Cup,Jiangmen,China,True,False,,,Germany
+1991-11-17,Taiwan,Italy,0,5,FIFA World Cup,Jiangmen,China,True,False,,,Italy
+1991-11-19,Norway,New Zealand,4,0,FIFA World Cup,Guangzhou,China,True,False,,,Norway
+1991-11-19,China,Denmark,2,2,FIFA World Cup,Guangzhou,China,False,False,,,Draw
+1991-11-19,Japan,Sweden,0,8,FIFA World Cup,Foshan,China,True,False,,,Sweden
+1991-11-19,Brazil,United States,0,5,FIFA World Cup,Guangzhou,China,True,False,,,United States
+1991-11-19,Italy,Nigeria,1,0,FIFA World Cup,Zhongshan,China,True,False,,,Italy
+1991-11-19,Taiwan,Germany,0,3,FIFA World Cup,Zhongshan,China,True,False,,,Germany
+1991-11-21,China,New Zealand,4,1,FIFA World Cup,Foshan,China,False,False,,,China
+1991-11-21,Norway,Denmark,2,1,FIFA World Cup,Guangzhou,China,True,False,,,Norway
+1991-11-21,Japan,United States,0,3,FIFA World Cup,Foshan,China,True,False,,,United States
+1991-11-21,Brazil,Sweden,0,2,FIFA World Cup,Guangzhou,China,True,False,,,Sweden
+1991-11-21,Taiwan,Nigeria,2,0,FIFA World Cup,Jiangmen,China,True,False,,,Taiwan
+1991-11-21,Italy,Germany,0,2,FIFA World Cup,Zhongshan,China,True,False,,,Germany
+1991-11-24,Denmark,Germany,1,2,FIFA World Cup,Zhongshan,China,True,False,,,Germany
+1991-11-24,China,Sweden,0,1,FIFA World Cup,Guangzhou,China,False,False,,,Sweden
+1991-11-24,Norway,Italy,3,2,FIFA World Cup,Jiangmen,China,True,False,,,Norway
+1991-11-24,United States,Taiwan,7,0,FIFA World Cup,Foshan,China,True,False,,,United States
+1991-11-27,Sweden,Norway,1,4,FIFA World Cup,Guangzhou,China,True,False,,,Norway
+1991-11-27,Germany,United States,2,5,FIFA World Cup,Guangzhou,China,True,False,,,United States
+1991-11-29,Sweden,Germany,4,0,FIFA World Cup,Guangzhou,China,True,False,,,Sweden
+1991-11-30,Norway,United States,1,2,FIFA World Cup,Guangzhou,China,True,False,,,United States
+1995-06-05,Germany,Japan,1,0,FIFA World Cup,Karlstad,Sweden,True,False,,,Germany
+1995-06-05,Sweden,Brazil,0,1,FIFA World Cup,Helsingborg,Sweden,False,False,,,Brazil
+1995-06-06,Norway,Nigeria,8,0,FIFA World Cup,Karlstad,Sweden,True,False,,,Norway
+1995-06-06,England,Canada,3,2,FIFA World Cup,Helsingborg,Sweden,True,False,,,England
+1995-06-06,United States,China,3,3,FIFA World Cup,Gävle,Sweden,True,False,,,Draw
+1995-06-06,Denmark,Australia,5,0,FIFA World Cup,Västerås,Sweden,True,False,,,Denmark
+1995-06-07,Sweden,Germany,3,2,FIFA World Cup,Helsingborg,Sweden,False,False,,,Sweden
+1995-06-07,Brazil,Japan,1,2,FIFA World Cup,Karlstad,Sweden,True,False,,,Japan
+1995-06-08,Norway,England,2,0,FIFA World Cup,Karlstad,Sweden,True,False,,,Norway
+1995-06-08,Nigeria,Canada,3,3,FIFA World Cup,Helsingborg,Sweden,True,False,,,Draw
+1995-06-08,United States,Denmark,2,0,FIFA World Cup,Gävle,Sweden,True,False,,,United States
+1995-06-08,China,Australia,4,2,FIFA World Cup,Västerås,Sweden,True,False,,,China
+1995-06-09,Sweden,Japan,2,0,FIFA World Cup,Västerås,Sweden,False,False,,,Sweden
+1995-06-09,Brazil,Germany,1,6,FIFA World Cup,Karlstad,Sweden,True,False,,,Germany
+1995-06-10,Norway,Canada,7,0,FIFA World Cup,Gävle,Sweden,True,False,,,Norway
+1995-06-10,Nigeria,England,2,3,FIFA World Cup,Karlstad,Sweden,True,False,,,England
+1995-06-10,United States,Australia,4,1,FIFA World Cup,Helsingborg,Sweden,True,False,,,United States
+1995-06-10,China,Denmark,3,1,FIFA World Cup,Västerås,Sweden,True,False,,,China
+1995-06-13,Japan,United States,0,4,FIFA World Cup,Gävle,Sweden,True,False,,,United States
+1995-06-13,Norway,Denmark,3,1,FIFA World Cup,Karlstad,Sweden,True,False,,,Norway
+1995-06-13,Germany,England,3,0,FIFA World Cup,Västerås,Sweden,True,False,,,Germany
+1995-06-13,Sweden,China,1,1,FIFA World Cup,Helsingborg,Sweden,False,True,3,4,China
+1995-06-15,United States,Norway,0,1,FIFA World Cup,Västerås,Sweden,True,False,,,Norway
+1995-06-15,Germany,China,1,0,FIFA World Cup,Helsingborg,Sweden,True,False,,,Germany
+1995-06-17,China,United States,0,2,FIFA World Cup,Gävle,Sweden,True,False,,,United States
+1995-06-18,Germany,Norway,0,2,FIFA World Cup,Solna,Sweden,True,False,,,Norway
+1999-06-19,United States,Denmark,3,0,FIFA World Cup,East Rutherford,United States,False,False,,,United States
+1999-06-19,Brazil,Mexico,7,1,FIFA World Cup,East Rutherford,United States,True,False,,,Brazil
+1999-06-19,Japan,Canada,1,1,FIFA World Cup,San Jose,United States,True,False,,,Draw
+1999-06-19,China,Sweden,2,1,FIFA World Cup,San Jose,United States,True,False,,,China
+1999-06-20,North Korea,Nigeria,1,2,FIFA World Cup,Pasadena,United States,True,False,,,Nigeria
+1999-06-20,Germany,Italy,1,1,FIFA World Cup,Pasadena,United States,True,False,,,Draw
+1999-06-20,Norway,Russia,2,1,FIFA World Cup,Foxborough,United States,True,False,,,Norway
+1999-06-20,Australia,Ghana,1,1,FIFA World Cup,Foxborough,United States,True,False,,,Draw
+1999-06-23,Norway,Canada,7,1,FIFA World Cup,Landover,United States,True,False,,,Norway
+1999-06-23,Japan,Russia,0,5,FIFA World Cup,Portland,United States,True,False,,,Russia
+1999-06-23,Australia,Sweden,1,3,FIFA World Cup,Landover,United States,True,False,,,Sweden
+1999-06-23,China,Ghana,7,0,FIFA World Cup,Portland,United States,True,False,,,China
+1999-06-24,United States,Nigeria,7,1,FIFA World Cup,Chicago,United States,False,False,,,United States
+1999-06-24,North Korea,Denmark,3,1,FIFA World Cup,Portland,United States,True,False,,,North Korea
+1999-06-24,Brazil,Italy,2,0,FIFA World Cup,Chicago,United States,True,False,,,Brazil
+1999-06-24,Germany,Mexico,6,0,FIFA World Cup,Portland,United States,True,False,,,Germany
+1999-06-26,Canada,Russia,1,4,FIFA World Cup,East Rutherford,United States,True,False,,,Russia
+1999-06-26,Norway,Japan,4,0,FIFA World Cup,Chicago,United States,True,False,,,Norway
+1999-06-26,China,Australia,3,1,FIFA World Cup,East Rutherford,United States,True,False,,,China
+1999-06-26,Ghana,Sweden,0,2,FIFA World Cup,Chicago,United States,True,False,,,Sweden
+1999-06-27,Nigeria,Denmark,2,0,FIFA World Cup,Landover,United States,True,False,,,Nigeria
+1999-06-27,United States,North Korea,3,0,FIFA World Cup,Foxborough,United States,False,False,,,United States
+1999-06-27,Germany,Brazil,3,3,FIFA World Cup,Landover,United States,True,False,,,Draw
+1999-06-27,Mexico,Italy,0,2,FIFA World Cup,Foxborough,United States,True,False,,,Italy
+1999-06-30,China,Russia,2,0,FIFA World Cup,San Jose,United States,True,False,,,China
+1999-06-30,Norway,Sweden,3,1,FIFA World Cup,San Jose,United States,True,False,,,Norway
+1999-07-01,United States,Germany,3,2,FIFA World Cup,Landover,United States,False,False,,,United States
+1999-07-01,Brazil,Nigeria,4,3,FIFA World Cup,Landover,United States,True,False,,,Brazil
+1999-07-04,United States,Brazil,2,0,FIFA World Cup,Stanford,United States,False,False,,,United States
+1999-07-04,Norway,China,0,5,FIFA World Cup,Foxborough,United States,True,False,,,China
+1999-07-10,Brazil,Norway,0,0,FIFA World Cup,Pasadena,United States,True,True,5,4,Brazil
+1999-07-10,United States,China,0,0,FIFA World Cup,Pasadena,United States,False,True,5,4,United States
+2003-09-20,Nigeria,North Korea,0,3,FIFA World Cup,Philadelphia,United States,True,False,,,North Korea
+2003-09-20,Norway,France,2,0,FIFA World Cup,Philadelphia,United States,True,False,,,Norway
+2003-09-20,Germany,Canada,4,1,FIFA World Cup,Columbus,United States,True,False,,,Germany
+2003-09-20,Japan,Argentina,6,0,FIFA World Cup,Columbus,United States,True,False,,,Japan
+2003-09-21,United States,Sweden,3,1,FIFA World Cup,"Washington, D.C.",United States,False,False,,,United States
+2003-09-21,Brazil,South Korea,3,0,FIFA World Cup,"Washington, D.C.",United States,True,False,,,Brazil
+2003-09-21,Australia,Russia,1,2,FIFA World Cup,Carson,United States,True,False,,,Russia
+2003-09-21,China,Ghana,1,0,FIFA World Cup,Carson,United States,True,False,,,China
+2003-09-24,Norway,Brazil,1,4,FIFA World Cup,"Washington, D.C.",United States,True,False,,,Brazil
+2003-09-24,France,South Korea,1,0,FIFA World Cup,"Washington, D.C.",United States,True,False,,,France
+2003-09-24,Germany,Japan,3,0,FIFA World Cup,Columbus,United States,True,False,,,Germany
+2003-09-24,Canada,Argentina,3,0,FIFA World Cup,Columbus,United States,True,False,,,Canada
+2003-09-25,Sweden,North Korea,1,0,FIFA World Cup,Philadelphia,United States,True,False,,,Sweden
+2003-09-25,United States,Nigeria,5,0,FIFA World Cup,Philadelphia,United States,False,False,,,United States
+2003-09-25,Ghana,Russia,0,3,FIFA World Cup,Carson,United States,True,False,,,Russia
+2003-09-25,China,Australia,1,1,FIFA World Cup,Carson,United States,True,False,,,Draw
+2003-09-27,South Korea,Norway,1,7,FIFA World Cup,Foxborough,United States,True,False,,,Norway
+2003-09-27,France,Brazil,1,1,FIFA World Cup,"Washington, D.C.",United States,True,False,,,Draw
+2003-09-27,Canada,Japan,3,1,FIFA World Cup,Foxborough,United States,True,False,,,Canada
+2003-09-27,Argentina,Germany,1,6,FIFA World Cup,"Washington, D.C.",United States,True,False,,,Germany
+2003-09-28,Sweden,Nigeria,3,0,FIFA World Cup,Columbus,United States,True,False,,,Sweden
+2003-09-28,United States,North Korea,3,0,FIFA World Cup,Columbus,United States,False,False,,,United States
+2003-09-28,Ghana,Australia,2,1,FIFA World Cup,Portland,United States,True,False,,,Ghana
+2003-09-28,China,Russia,1,0,FIFA World Cup,Portland,United States,True,False,,,China
+2003-10-01,Brazil,Sweden,1,2,FIFA World Cup,Foxborough,United States,True,False,,,Sweden
+2003-10-01,United States,Norway,1,0,FIFA World Cup,Foxborough,United States,False,False,,,United States
+2003-10-02,Germany,Russia,7,1,FIFA World Cup,Portland,United States,True,False,,,Germany
+2003-10-02,China,Canada,0,1,FIFA World Cup,Portland,United States,True,False,,,Canada
+2003-10-05,United States,Germany,0,3,FIFA World Cup,Portland,United States,False,False,,,Germany
+2003-10-05,Sweden,Canada,2,1,FIFA World Cup,Portland,United States,True,False,,,Sweden
+2003-10-11,United States,Canada,3,1,FIFA World Cup,Carson,United States,False,False,,,United States
+2003-10-12,Germany,Sweden,2,1,FIFA World Cup,Carson,United States,True,False,,,Germany
+2007-09-10,Germany,Argentina,11,0,FIFA World Cup,Shanghai,China,True,False,,,Germany
+2007-09-11,Japan,England,2,2,FIFA World Cup,Shanghai,China,True,False,,,Draw
+2007-09-11,United States,North Korea,2,2,FIFA World Cup,Chengdu,China,True,False,,,Draw
+2007-09-11,Nigeria,Sweden,1,1,FIFA World Cup,Chengdu,China,True,False,,,Draw
+2007-09-12,Ghana,Australia,1,4,FIFA World Cup,Hangzhou,China,True,False,,,Australia
+2007-09-12,Norway,Canada,2,1,FIFA World Cup,Hangzhou,China,True,False,,,Norway
+2007-09-12,New Zealand,Brazil,0,5,FIFA World Cup,Wuhan,China,True,False,,,Brazil
+2007-09-12,China,Denmark,3,2,FIFA World Cup,Wuhan,China,False,False,,,China
+2007-09-14,Argentina,Japan,0,1,FIFA World Cup,Shanghai,China,True,False,,,Japan
+2007-09-14,England,Germany,0,0,FIFA World Cup,Shanghai,China,True,False,,,Draw
+2007-09-14,Sweden,United States,0,2,FIFA World Cup,Chengdu,China,True,False,,,United States
+2007-09-14,North Korea,Nigeria,2,0,FIFA World Cup,Chengdu,China,True,False,,,North Korea
+2007-09-15,Canada,Ghana,4,0,FIFA World Cup,Hangzhou,China,True,False,,,Canada
+2007-09-15,Australia,Norway,1,1,FIFA World Cup,Hangzhou,China,True,False,,,Draw
+2007-09-15,Denmark,New Zealand,2,0,FIFA World Cup,Wuhan,China,True,False,,,Denmark
+2007-09-15,China,Brazil,0,4,FIFA World Cup,Wuhan,China,False,False,,,Brazil
+2007-09-17,Germany,Japan,2,0,FIFA World Cup,Hangzhou,China,True,False,,,Germany
+2007-09-17,England,Argentina,6,1,FIFA World Cup,Chengdu,China,True,False,,,England
+2007-09-18,Nigeria,United States,0,1,FIFA World Cup,Shanghai,China,True,False,,,United States
+2007-09-18,North Korea,Sweden,1,2,FIFA World Cup,Tianjin,China,True,False,,,Sweden
+2007-09-20,Norway,Ghana,7,2,FIFA World Cup,Hangzhou,China,True,False,,,Norway
+2007-09-20,Australia,Canada,2,2,FIFA World Cup,Chengdu,China,True,False,,,Draw
+2007-09-20,China,New Zealand,2,0,FIFA World Cup,Tianjin,China,False,False,,,China
+2007-09-20,Brazil,Denmark,1,0,FIFA World Cup,Hangzhou,China,True,False,,,Brazil
+2007-09-22,Germany,North Korea,3,0,FIFA World Cup,Wuhan,China,True,False,,,Germany
+2007-09-22,United States,England,3,0,FIFA World Cup,Tianjin,China,True,False,,,United States
+2007-09-23,China,Norway,0,1,FIFA World Cup,Wuhan,China,False,False,,,Norway
+2007-09-23,Brazil,Australia,3,2,FIFA World Cup,Tianjin,China,True,False,,,Brazil
+2007-09-26,Germany,Norway,3,0,FIFA World Cup,Tianjin,China,True,False,,,Germany
+2007-09-27,United States,Brazil,0,4,FIFA World Cup,Hangzhou,China,True,False,,,Brazil
+2007-09-30,Norway,United States,1,4,FIFA World Cup,Shanghai,China,True,False,,,United States
+2007-09-30,Germany,Brazil,2,0,FIFA World Cup,Shanghai,China,True,False,,,Germany
+2011-06-26,Nigeria,France,0,1,FIFA World Cup,Sinsheim,Germany,True,False,,,France
+2011-06-26,Germany,Canada,2,1,FIFA World Cup,Berlin,Germany,False,False,,,Germany
+2011-06-27,Japan,New Zealand,2,1,FIFA World Cup,Bochum,Germany,True,False,,,Japan
+2011-06-27,Mexico,England,1,1,FIFA World Cup,Wolfsburg,Germany,True,False,,,Draw
+2011-06-28,Colombia,Sweden,0,1,FIFA World Cup,Leverkusen,Germany,True,False,,,Sweden
+2011-06-28,United States,North Korea,2,0,FIFA World Cup,Dresden,Germany,True,False,,,United States
+2011-06-29,Norway,Equatorial Guinea,1,0,FIFA World Cup,Augsburg,Germany,True,False,,,Norway
+2011-06-29,Brazil,Australia,1,0,FIFA World Cup,Mönchengladbach,Germany,True,False,,,Brazil
+2011-06-30,Canada,France,0,4,FIFA World Cup,Bochum,Germany,True,False,,,France
+2011-06-30,Germany,Nigeria,1,0,FIFA World Cup,Frankfurt,Germany,False,False,,,Germany
+2011-07-01,Japan,Mexico,4,0,FIFA World Cup,Leverkusen,Germany,True,False,,,Japan
+2011-07-01,New Zealand,England,1,2,FIFA World Cup,Dresden,Germany,True,False,,,England
+2011-07-02,North Korea,Sweden,0,1,FIFA World Cup,Augsburg,Germany,True,False,,,Sweden
+2011-07-02,United States,Colombia,3,0,FIFA World Cup,Sinsheim,Germany,True,False,,,United States
+2011-07-03,Australia,Equatorial Guinea,3,2,FIFA World Cup,Bochum,Germany,True,False,,,Australia
+2011-07-03,Brazil,Norway,3,0,FIFA World Cup,Wolfsburg,Germany,True,False,,,Brazil
+2011-07-05,Germany,France,4,2,FIFA World Cup,Mönchengladbach,Germany,False,False,,,Germany
+2011-07-05,Canada,Nigeria,0,1,FIFA World Cup,Dresden,Germany,True,False,,,Nigeria
+2011-07-05,England,Japan,2,0,FIFA World Cup,Augsburg,Germany,True,False,,,England
+2011-07-05,New Zealand,Mexico,2,2,FIFA World Cup,Sinsheim,Germany,True,False,,,Draw
+2011-07-06,Sweden,United States,2,1,FIFA World Cup,Wolfsburg,Germany,True,False,,,Sweden
+2011-07-06,North Korea,Colombia,0,0,FIFA World Cup,Bochum,Germany,True,False,,,Draw
+2011-07-06,Equatorial Guinea,Brazil,0,3,FIFA World Cup,Frankfurt,Germany,True,False,,,Brazil
+2011-07-06,Australia,Norway,2,1,FIFA World Cup,Leverkusen,Germany,True,False,,,Australia
+2011-07-09,England,France,1,1,FIFA World Cup,Leverkusen,Germany,True,True,3,4,France
+2011-07-09,Germany,Japan,0,1,FIFA World Cup,Wolfsburg,Germany,False,False,,,Japan
+2011-07-10,Sweden,Australia,3,1,FIFA World Cup,Augsburg,Germany,True,False,,,Sweden
+2011-07-10,Brazil,United States,2,2,FIFA World Cup,Dresden,Germany,True,True,3,5,United States
+2011-07-13,France,United States,1,3,FIFA World Cup,Mönchengladbach,Germany,True,False,,,United States
+2011-07-13,Japan,Sweden,3,1,FIFA World Cup,Frankfurt,Germany,True,False,,,Japan
+2011-07-16,Sweden,France,2,1,FIFA World Cup,Sinsheim,Germany,True,False,,,Sweden
+2011-07-17,Japan,United States,2,2,FIFA World Cup,Frankfurt,Germany,True,True,3,1,Japan
+2015-06-06,Canada,China,1,0,FIFA World Cup,Edmonton,Canada,False,False,,,Canada
+2015-06-06,New Zealand,Netherlands,0,1,FIFA World Cup,Edmonton,Canada,True,False,,,Netherlands
+2015-06-07,Norway,Thailand,4,0,FIFA World Cup,Ottawa,Canada,True,False,,,Norway
+2015-06-07,Germany,Ivory Coast,10,0,FIFA World Cup,Ottawa,Canada,True,False,,,Germany
+2015-06-08,Cameroon,Ecuador,6,0,FIFA World Cup,Vancouver,Canada,True,False,,,Cameroon
+2015-06-08,Japan,Switzerland,1,0,FIFA World Cup,Vancouver,Canada,True,False,,,Japan
+2015-06-08,Sweden,Nigeria,3,3,FIFA World Cup,Winnipeg,Canada,True,False,,,Draw
+2015-06-08,United States,Australia,3,1,FIFA World Cup,Winnipeg,Canada,True,False,,,United States
+2015-06-09,Spain,Costa Rica,1,1,FIFA World Cup,Montreal,Canada,True,False,,,Draw
+2015-06-09,Brazil,South Korea,2,0,FIFA World Cup,Montreal,Canada,True,False,,,Brazil
+2015-06-09,France,England,1,0,FIFA World Cup,Moncton,Canada,True,False,,,France
+2015-06-09,Colombia,Mexico,1,1,FIFA World Cup,Moncton,Canada,True,False,,,Draw
+2015-06-11,China,Netherlands,1,0,FIFA World Cup,Edmonton,Canada,True,False,,,China
+2015-06-11,Canada,New Zealand,0,0,FIFA World Cup,Edmonton,Canada,False,False,,,Draw
+2015-06-11,Germany,Norway,1,1,FIFA World Cup,Ottawa,Canada,True,False,,,Draw
+2015-06-11,Ivory Coast,Thailand,2,3,FIFA World Cup,Ottawa,Canada,True,False,,,Thailand
+2015-06-12,Switzerland,Ecuador,10,1,FIFA World Cup,Vancouver,Canada,True,False,,,Switzerland
+2015-06-12,Japan,Cameroon,2,1,FIFA World Cup,Vancouver,Canada,True,False,,,Japan
+2015-06-12,Australia,Nigeria,2,0,FIFA World Cup,Winnipeg,Canada,True,False,,,Australia
+2015-06-12,United States,Sweden,0,0,FIFA World Cup,Winnipeg,Canada,True,False,,,Draw
+2015-06-13,Brazil,Spain,1,0,FIFA World Cup,Montreal,Canada,True,False,,,Brazil
+2015-06-13,South Korea,Costa Rica,2,2,FIFA World Cup,Montreal,Canada,True,False,,,Draw
+2015-06-13,France,Colombia,0,2,FIFA World Cup,Moncton,Canada,True,False,,,Colombia
+2015-06-13,England,Mexico,2,1,FIFA World Cup,Moncton,Canada,True,False,,,England
+2015-06-15,Canada,Netherlands,1,1,FIFA World Cup,Montreal,Canada,False,False,,,Draw
+2015-06-15,China,New Zealand,2,2,FIFA World Cup,Winnipeg,Canada,True,False,,,Draw
+2015-06-15,Thailand,Germany,0,4,FIFA World Cup,Winnipeg,Canada,True,False,,,Germany
+2015-06-15,Ivory Coast,Norway,1,3,FIFA World Cup,Moncton,Canada,True,False,,,Norway
+2015-06-16,Ecuador,Japan,0,1,FIFA World Cup,Winnipeg,Canada,True,False,,,Japan
+2015-06-16,Switzerland,Cameroon,1,2,FIFA World Cup,Edmonton,Canada,True,False,,,Cameroon
+2015-06-16,Nigeria,United States,0,1,FIFA World Cup,Vancouver,Canada,True,False,,,United States
+2015-06-16,Australia,Sweden,1,1,FIFA World Cup,Edmonton,Canada,True,False,,,Draw
+2015-06-17,Costa Rica,Brazil,0,1,FIFA World Cup,Moncton,Canada,True,False,,,Brazil
+2015-06-17,South Korea,Spain,2,1,FIFA World Cup,Ottawa,Canada,True,False,,,South Korea
+2015-06-17,Mexico,France,0,5,FIFA World Cup,Ottawa,Canada,True,False,,,France
+2015-06-17,England,Colombia,2,1,FIFA World Cup,Montreal,Canada,True,False,,,England
+2015-06-20,Germany,Sweden,4,1,FIFA World Cup,Ottawa,Canada,True,False,,,Germany
+2015-06-20,China,Cameroon,1,0,FIFA World Cup,Edmonton,Canada,True,False,,,China
+2015-06-21,Brazil,Australia,0,1,FIFA World Cup,Moncton,Canada,True,False,,,Australia
+2015-06-21,France,South Korea,3,0,FIFA World Cup,Montreal,Canada,True,False,,,France
+2015-06-21,Canada,Switzerland,1,0,FIFA World Cup,Vancouver,Canada,False,False,,,Canada
+2015-06-22,Norway,England,1,2,FIFA World Cup,Ottawa,Canada,True,False,,,England
+2015-06-22,United States,Colombia,2,0,FIFA World Cup,Edmonton,Canada,True,False,,,United States
+2015-06-23,Japan,Netherlands,2,1,FIFA World Cup,Vancouver,Canada,True,False,,,Japan
+2015-06-26,Germany,France,1,1,FIFA World Cup,Montreal,Canada,True,True,5,4,Germany
+2015-06-26,China,United States,0,1,FIFA World Cup,Ottawa,Canada,True,False,,,United States
+2015-06-27,Australia,Japan,0,1,FIFA World Cup,Edmonton,Canada,True,False,,,Japan
+2015-06-27,Canada,England,1,2,FIFA World Cup,Vancouver,Canada,False,False,,,England
+2015-06-30,United States,Germany,2,0,FIFA World Cup,Montreal,Canada,True,False,,,United States
+2015-07-01,Japan,England,2,1,FIFA World Cup,Edmonton,Canada,True,False,,,Japan
+2015-07-04,Germany,England,0,1,FIFA World Cup,Edmonton,Canada,True,False,,,England
+2015-07-05,United States,Japan,5,2,FIFA World Cup,Vancouver,Canada,True,False,,,United States
+2019-06-07,France,South Korea,4,0,FIFA World Cup,Paris,France,False,False,,,France
+2019-06-08,Norway,Nigeria,3,0,FIFA World Cup,Reims,France,True,False,,,Norway
+2019-06-08,Germany,China,1,0,FIFA World Cup,Rennes,France,True,False,,,Germany
+2019-06-08,Spain,South Africa,3,1,FIFA World Cup,Le Havre,France,True,False,,,Spain
+2019-06-09,Australia,Italy,1,2,FIFA World Cup,Valenciennes,France,True,False,,,Italy
+2019-06-09,Brazil,Jamaica,3,0,FIFA World Cup,Grenoble,France,True,False,,,Brazil
+2019-06-09,England,Scotland,2,1,FIFA World Cup,Nice,France,True,False,,,England
+2019-06-10,Argentina,Japan,0,0,FIFA World Cup,Paris,France,True,False,,,Draw
+2019-06-10,Canada,Cameroon,1,0,FIFA World Cup,Montpellier,France,True,False,,,Canada
+2019-06-11,New Zealand,Netherlands,0,1,FIFA World Cup,Le Havre,France,True,False,,,Netherlands
+2019-06-11,Chile,Sweden,0,2,FIFA World Cup,Rennes,France,True,False,,,Sweden
+2019-06-11,United States,Thailand,13,0,FIFA World Cup,Reims,France,True,False,,,United States
+2019-06-12,Nigeria,South Korea,2,0,FIFA World Cup,Grenoble,France,True,False,,,Nigeria
+2019-06-12,France,Norway,2,1,FIFA World Cup,Nice,France,False,False,,,France
+2019-06-12,Germany,Spain,1,0,FIFA World Cup,Valenciennes,France,True,False,,,Germany
+2019-06-13,South Africa,China,0,1,FIFA World Cup,Paris,France,True,False,,,China
+2019-06-13,Australia,Brazil,3,2,FIFA World Cup,Montpellier,France,True,False,,,Australia
+2019-06-14,Jamaica,Italy,0,5,FIFA World Cup,Reims,France,True,False,,,Italy
+2019-06-14,Japan,Scotland,2,1,FIFA World Cup,Rennes,France,True,False,,,Japan
+2019-06-14,England,Argentina,1,0,FIFA World Cup,Le Havre,France,True,False,,,England
+2019-06-15,Netherlands,Cameroon,3,1,FIFA World Cup,Valenciennes,France,True,False,,,Netherlands
+2019-06-15,Canada,New Zealand,2,0,FIFA World Cup,Grenoble,France,True,False,,,Canada
+2019-06-16,Sweden,Thailand,5,1,FIFA World Cup,Nice,France,True,False,,,Sweden
+2019-06-16,United States,Chile,3,0,FIFA World Cup,Paris,France,True,False,,,United States
+2019-06-17,France,Nigeria,1,0,FIFA World Cup,Rennes,France,False,False,,,France
+2019-06-17,South Korea,Norway,1,2,FIFA World Cup,Reims,France,True,False,,,Norway
+2019-06-17,South Africa,Germany,0,4,FIFA World Cup,Montpellier,France,True,False,,,Germany
+2019-06-17,China,Spain,0,0,FIFA World Cup,Le Havre,France,True,False,,,Draw
+2019-06-18,Jamaica,Australia,1,4,FIFA World Cup,Grenoble,France,True,False,,,Australia
+2019-06-18,Italy,Brazil,0,1,FIFA World Cup,Valenciennes,France,True,False,,,Brazil
+2019-06-19,Japan,England,0,2,FIFA World Cup,Nice,France,True,False,,,England
+2019-06-19,Scotland,Argentina,3,3,FIFA World Cup,Paris,France,True,False,,,Draw
+2019-06-20,Netherlands,Canada,2,1,FIFA World Cup,Reims,France,True,False,,,Netherlands
+2019-06-20,Cameroon,New Zealand,2,1,FIFA World Cup,Montpellier,France,True,False,,,Cameroon
+2019-06-20,Sweden,United States,0,2,FIFA World Cup,Le Havre,France,True,False,,,United States
+2019-06-20,Thailand,Chile,0,2,FIFA World Cup,Rennes,France,True,False,,,Chile
+2019-06-22,Germany,Nigeria,3,0,FIFA World Cup,Grenoble,France,True,False,,,Germany
+2019-06-22,Norway,Australia,1,1,FIFA World Cup,Nice,France,True,True,4,1,Norway
+2019-06-23,England,Cameroon,3,0,FIFA World Cup,Valenciennes,France,True,False,,,England
+2019-06-23,France,Brazil,2,1,FIFA World Cup,Le Havre,France,False,False,,,France
+2019-06-24,Spain,United States,1,2,FIFA World Cup,Reims,France,True,False,,,United States
+2019-06-24,Sweden,Canada,1,0,FIFA World Cup,Paris,France,True,False,,,Sweden
+2019-06-25,Italy,China,2,0,FIFA World Cup,Montpellier,France,True,False,,,Italy
+2019-06-25,Netherlands,Japan,2,1,FIFA World Cup,Rennes,France,True,False,,,Netherlands
+2019-06-27,Norway,England,0,3,FIFA World Cup,Le Havre,France,True,False,,,England
+2019-06-28,France,United States,1,2,FIFA World Cup,Paris,France,False,False,,,United States
+2019-06-29,Italy,Netherlands,0,2,FIFA World Cup,Valenciennes,France,True,False,,,Netherlands
+2019-06-29,Germany,Sweden,1,2,FIFA World Cup,Rennes,France,True,False,,,Sweden
+2019-07-02,England,United States,1,2,FIFA World Cup,Décines-Charpieu,France,True,False,,,United States
+2019-07-03,Netherlands,Sweden,1,0,FIFA World Cup,Décines-Charpieu,France,True,False,,,Netherlands
+2019-07-06,England,Sweden,1,2,FIFA World Cup,Nice,France,True,False,,,Sweden
+2019-07-07,United States,Netherlands,2,0,FIFA World Cup,Décines-Charpieu,France,True,False,,,United States
+2023-07-20,New Zealand,Norway,1,0,FIFA World Cup,Auckland,New Zealand,False,False,,,New Zealand
+2023-07-20,Australia,Republic of Ireland,1,0,FIFA World Cup,Sydney,Australia,False,False,,,Australia
+2023-07-21,Philippines,Switzerland,0,2,FIFA World Cup,Dunedin,New Zealand,True,False,,,Switzerland
+2023-07-21,Nigeria,Canada,0,0,FIFA World Cup,Melbourne,Australia,True,False,,,Draw
+2023-07-21,Spain,Costa Rica,3,0,FIFA World Cup,Wellington,New Zealand,True,False,,,Spain
+2023-07-22,Zambia,Japan,0,5,FIFA World Cup,Hamilton,New Zealand,True,False,,,Japan
+2023-07-22,England,Haiti,1,0,FIFA World Cup,Brisbane,Australia,True,False,,,England
+2023-07-22,Denmark,China,1,0,FIFA World Cup,Perth,Australia,True,False,,,Denmark
+2023-07-22,United States,Vietnam,3,0,FIFA World Cup,Auckland,New Zealand,True,False,,,United States
+2023-07-23,Netherlands,Portugal,1,0,FIFA World Cup,Dunedin,New Zealand,True,False,,,Netherlands
+2023-07-23,France,Jamaica,0,0,FIFA World Cup,Sydney,Australia,True,False,,,Draw
+2023-07-23,Sweden,South Africa,2,1,FIFA World Cup,Wellington,New Zealand,True,False,,,Sweden
+2023-07-24,Brazil,Panama,4,0,FIFA World Cup,Adelaide,Australia,True,False,,,Brazil
+2023-07-24,Italy,Argentina,1,0,FIFA World Cup,Auckland,New Zealand,True,False,,,Italy
+2023-07-24,Germany,Morocco,6,0,FIFA World Cup,Melbourne,Australia,True,False,,,Germany
+2023-07-25,New Zealand,Philippines,0,1,FIFA World Cup,Wellington,New Zealand,False,False,,,Philippines
+2023-07-25,Switzerland,Norway,0,0,FIFA World Cup,Hamilton,New Zealand,True,False,,,Draw
+2023-07-25,Colombia,South Korea,2,0,FIFA World Cup,Sydney,Australia,True,False,,,Colombia
+2023-07-26,Canada,Republic of Ireland,2,1,FIFA World Cup,Perth,Australia,True,False,,,Canada
+2023-07-26,Japan,Costa Rica,2,0,FIFA World Cup,Dunedin,New Zealand,True,False,,,Japan
+2023-07-26,Spain,Zambia,5,0,FIFA World Cup,Auckland,New Zealand,True,False,,,Spain
+2023-07-27,Australia,Nigeria,2,3,FIFA World Cup,Brisbane,Australia,False,False,,,Nigeria
+2023-07-27,United States,Netherlands,1,1,FIFA World Cup,Wellington,New Zealand,True,False,,,Draw
+2023-07-27,Portugal,Vietnam,2,0,FIFA World Cup,Hamilton,New Zealand,True,False,,,Portugal
+2023-07-28,England,Denmark,1,0,FIFA World Cup,Sydney,Australia,True,False,,,England
+2023-07-28,China,Haiti,1,0,FIFA World Cup,Adelaide,Australia,True,False,,,China
+2023-07-28,Argentina,South Africa,2,2,FIFA World Cup,Dunedin,New Zealand,True,False,,,Draw
+2023-07-29,France,Brazil,2,1,FIFA World Cup,Brisbane,Australia,True,False,,,France
+2023-07-29,Panama,Jamaica,0,1,FIFA World Cup,Perth,Australia,True,False,,,Jamaica
+2023-07-29,Sweden,Italy,5,0,FIFA World Cup,Wellington,New Zealand,True,False,,,Sweden
+2023-07-30,New Zealand,Switzerland,0,0,FIFA World Cup,Dunedin,New Zealand,False,False,,,Draw
+2023-07-30,Norway,Philippines,6,0,FIFA World Cup,Auckland,New Zealand,True,False,,,Norway
+2023-07-30,South Korea,Morocco,0,1,FIFA World Cup,Adelaide,Australia,True,False,,,Morocco
+2023-07-30,Germany,Colombia,1,2,FIFA World Cup,Sydney,Australia,True,False,,,Colombia
+2023-07-31,Australia,Canada,4,0,FIFA World Cup,Melbourne,Australia,False,False,,,Australia
+2023-07-31,Republic of Ireland,Nigeria,0,0,FIFA World Cup,Brisbane,Australia,True,False,,,Draw
+2023-07-31,Japan,Spain,4,0,FIFA World Cup,Wellington,New Zealand,True,False,,,Japan
+2023-07-31,Costa Rica,Zambia,1,3,FIFA World Cup,Hamilton,New Zealand,True,False,,,Zambia
+2023-08-01,China,England,1,6,FIFA World Cup,Adelaide,Australia,True,False,,,England
+2023-08-01,Haiti,Denmark,0,2,FIFA World Cup,Perth,Australia,True,False,,,Denmark
+2023-08-01,Portugal,United States,0,0,FIFA World Cup,Auckland,New Zealand,True,False,,,Draw
+2023-08-01,Vietnam,Netherlands,0,7,FIFA World Cup,Dunedin,New Zealand,True,False,,,Netherlands
+2023-08-02,Panama,France,3,6,FIFA World Cup,Sydney,Australia,True,False,,,France
+2023-08-02,Jamaica,Brazil,0,0,FIFA World Cup,Melbourne,Australia,True,False,,,Draw
+2023-08-02,Argentina,Sweden,0,2,FIFA World Cup,Hamilton,New Zealand,True,False,,,Sweden
+2023-08-02,South Africa,Italy,3,2,FIFA World Cup,Wellington,New Zealand,True,False,,,South Africa
+2023-08-03,South Korea,Germany,1,1,FIFA World Cup,Brisbane,Australia,True,False,,,Draw
+2023-08-03,Morocco,Colombia,1,0,FIFA World Cup,Perth,Australia,True,False,,,Morocco
+2023-08-05,Switzerland,Spain,1,5,FIFA World Cup,Auckland,New Zealand,True,False,,,Spain
+2023-08-05,Japan,Norway,3,1,FIFA World Cup,Wellington,New Zealand,True,False,,,Japan
+2023-08-06,Netherlands,South Africa,2,0,FIFA World Cup,Sydney,Australia,True,False,,,Netherlands
+2023-08-06,Sweden,United States,0,0,FIFA World Cup,Melbourne,Australia,True,True,5,4,Sweden
+2023-08-07,England,Nigeria,0,0,FIFA World Cup,Brisbane,Australia,True,True,4,2,England
+2023-08-07,Australia,Denmark,2,0,FIFA World Cup,Sydney,Australia,False,False,,,Australia
+2023-08-08,Colombia,Jamaica,1,0,FIFA World Cup,Melbourne,Australia,True,False,,,Colombia
+2023-08-08,France,Morocco,4,0,FIFA World Cup,Adelaide,Australia,True,False,,,France
+2023-08-11,Spain,Netherlands,2,1,FIFA World Cup,Wellington,New Zealand,True,False,,,Spain
+2023-08-11,Japan,Sweden,1,2,FIFA World Cup,Auckland,New Zealand,True,False,,,Sweden
+2023-08-12,Australia,France,0,0,FIFA World Cup,Brisbane,Australia,False,True,7,6,Australia
+2023-08-12,England,Colombia,2,1,FIFA World Cup,Sydney,Australia,True,False,,,England
+2023-08-15,Spain,Sweden,2,1,FIFA World Cup,Auckland,New Zealand,True,False,,,Spain
+2023-08-16,Australia,England,1,3,FIFA World Cup,Sydney,Australia,False,False,,,England
+2023-08-19,Australia,Sweden,0,2,FIFA World Cup,Brisbane,Australia,False,False,,,Sweden
+2023-08-20,Spain,England,1,0,FIFA World Cup,Sydney,Australia,True,False,,,Spain
